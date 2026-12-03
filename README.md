@@ -21,21 +21,8 @@
 ## Sekilas
 
 <p align="center">
-  <img src="docs/img/demo.gif" width="100%" alt="Menjelajahi dunia 3D CITIZENESIA">
+  <img src="docs/img/demo.gif" width="260" alt="Demo: menjelajah dunia 3D CITIZENESIA">
 </p>
-
-<p align="center">
-  <img src="docs/img/kas.jpg" width="100%" alt="Alun-alun: Pak Presiden di podium, papan RAKYAT, dan Rumah Makan Rakyat">
-</p>
-
-<table>
-  <tr>
-    <td align="center"><img src="docs/img/sekolah.jpg" width="100%" alt="Sekolah Citizenesia dengan guru dari komentar"><br><sub>Sekolah & kantin — guru dan kepsek dari komentar</sub></td>
-    <td align="center"><img src="docs/img/makan.jpg" width="100%" alt="Rumah Makan Rakyat"><br><sub>Rumah Makan Rakyat, menu & dapur terbuka</sub></td>
-    <td align="center"><img src="docs/img/creator.jpg" width="100%" alt="Membuat karakter rakyat"><br><sub>Desain rakyatmu sebelum masuk</sub></td>
-  </tr>
-</table>
-
 ## Fitur utama
 
 - **Jadi salah satu rakyat.** Pilih nama akunmu dan desain LOOK (topi, ikat kepala, kacamata, kumis, helm astronot). Mulai dari gapura "SELAMAT DATANG DI CITIZENESIA".
