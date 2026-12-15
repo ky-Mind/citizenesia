@@ -14,6 +14,7 @@
   <img src="https://img.shields.io/badge/Cloudflare%20Workers-F38020?logo=cloudflare&logoColor=white" alt="Cloudflare Workers">
   <img src="https://img.shields.io/badge/Durable%20Objects-F38020?logo=cloudflare&logoColor=white" alt="Durable Objects">
   <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/lisensi-MIT-5c8a45" alt="MIT">
 </p>
 
 **CITIZENESIA** adalah negara kecil fiksi yang rakyatnya adalah penontonnya sendiri — dunia bermain dari reels [@citizenesia.official](https://www.instagram.com/citizenesia.official/). Dua aturan, sama persis seperti di videonya: **follow = kamu jadi salah satu rakyat**, dan **komentar dengan like terbanyak = yang terjadi di episode berikutnya**. Kampung di game ini adalah kampung episode terbaru, dibangun dari sumber 3D yang sama, jadi bentuknya persis seperti di reels.
@@ -96,3 +97,7 @@ worker/index.js          Cloudflare Worker + Durable Object `Room` (SQLite)
 ---
 
 <p align="center"><sub>Dibuat oleh <a href="https://github.com/ky-Mind">ky-Mind</a> · <a href="https://kymind.web.id">kymind.web.id</a></sub></p>
+
+## Lisensi
+
+Dirilis di bawah lisensi [MIT](LICENSE) © 2026 ky-Mind. Bebas dipakai, diubah, dan disebarkan selama tetap menyertakan pemberitahuan hak cipta ini.
